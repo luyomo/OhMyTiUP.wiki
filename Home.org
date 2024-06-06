@@ -1,1 +1,3 @@
 Welcome to the OhMyTiUP wiki!
+* Category
+** [[./tidb-on-aks/home.org][TiDB-On-AKS]]

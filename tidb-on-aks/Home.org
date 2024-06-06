@@ -1,0 +1,12 @@
+* Web APP
+** Private cluster
+   + Deploy AKS cluster in the subscription
+   + Deploy Container APP(API) in the subscription to control AKS resource
+   + Web Application
+** Pubic cluster with IP restrict
+   + Deploy AKS Cluster in the subscription
+   + Add Backend IP whitelist to K8S
+   + Web Application
+** Public cluster without restrict
+   + Deploy AKS Cluster in the subscription
+   + Web Application
