@@ -10,3 +10,36 @@
 ** Public cluster without restrict
    + Deploy AKS Cluster in the subscription
    + Web Application
+* Todo List
+  + Separate the backend into web page / aks  / gcp / k8s
+    The reason to separate the source into three,
+    - the k8s api will be deployed into different location according the customer's option.
+    - web page is the frontend
+    - azure is one backend which will handle the api in the backend
+    - gcp is one backend which will handle the api in the backend
+  + Frontend
+    - Fix the subscription option
+    - Fix the resource group option
+    - After clicking the cluster creation button, go to the dashboard
+    - Automatic fill in the client id/secret in the login page
+    - Create the Private Link between your and your cluster
+  + Azure
+    - Deploy grafana and open it from public load balancer
+    - Add firewall to the public loadbalancer
+    - Deploy VM cluster to keep metrics
+    - Add monitoring to VM load blancer
+    - Collect Cluster log and sync it to supporter
+    - Enable Audit Log
+    - Gather operation log
+    - Alert to email/line(TBD)
+    - Regular backup
+    - PITR backup
+    - Data import with lighting
+    - Data Export with dumpling
+    - Scale out
+    - Scale in
+    - Scale UP
+    - Scale Down
+    - TiDB Auto Scaling
+    - TiKV Auto Scaling
+    - TiFlash Auto Scaling
