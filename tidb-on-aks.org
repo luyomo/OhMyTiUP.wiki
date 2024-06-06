@@ -18,11 +18,21 @@
     - azure is one backend which will handle the api in the backend
     - gcp is one backend which will handle the api in the backend
   + Frontend
-    - Fix the subscription option
-    - Fix the resource group option
-    - After clicking the cluster creation button, go to the dashboard
-    - Automatic fill in the client id/secret in the login page
     - Create the Private Link between your and your cluster
+    - Remove the ssh key from the aks creation
+    - Automatic fill in the client id/secret in the login page
+    - TiDB Version config into DB
+    - Region option config into DB
+    - VM Spec config into DB
+    - Merge the Get(Get subscription/resource group) into one function
+    - Fetch AKS basic from GUI direct
+    - Update the State to complete regularly
+    - Show customer info in the page
+    - Get all tidb tags from repo
+      GET /repos/:owner/:repo/git/refs/tags
+    - Sort the K8S version in the creation form
+    - How to use workflow to create AKS Cluster
+    - Add progress of cluster creation
   + Azure
     - Deploy grafana and open it from public load balancer
     - Add firewall to the public loadbalancer
