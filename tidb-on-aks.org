@@ -18,7 +18,6 @@
     - azure is one backend which will handle the api in the backend
     - gcp is one backend which will handle the api in the backend
   + Frontend
-    - Create the Private Link between your and your cluster
     - Remove the ssh key from the aks creation
     - Automatic fill in the client id/secret in the login page
     - TiDB Version config into DB
@@ -33,6 +32,9 @@
     - Sort the K8S version in the creation form
     - How to use workflow to create AKS Cluster
     - Add progress of cluster creation
+    - When does the private endpoint have multiple endpoints? And How to show in the private endpoint page.
+  + Backend
+    - Use tidb-operator 1.6 version
   + Azure
     - Deploy grafana and open it from public load balancer
     - Add firewall to the public loadbalancer
