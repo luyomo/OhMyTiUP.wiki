@@ -1,15 +1,3 @@
-* Web APP
-** Private cluster
-   + Deploy AKS cluster in the subscription
-   + Deploy Container APP(API) in the subscription to control AKS resource
-   + Web Application
-** Pubic cluster with IP restrict
-   + Deploy AKS Cluster in the subscription
-   + Add Backend IP whitelist to K8S
-   + Web Application
-** Public cluster without restrict
-   + Deploy AKS Cluster in the subscription
-   + Web Application
 * Todo List
   + Separate the backend into web page / aks  / gcp / k8s
     The reason to separate the source into three,
@@ -18,7 +6,14 @@
     - azure is one backend which will handle the api in the backend
     - gcp is one backend which will handle the api in the backend
   + Frontend
-    - Remove the ssh key from the aks creation
+    - Config file update
+      Where to get the config information of one version.
+      + TiDB
+      + TiKV
+      + PD
+      + TiFlash
+      + DM
+      + TiCDC
     - Automatic fill in the client id/secret in the login page
     - TiDB Version config into DB
     - Region option config into DB
@@ -62,3 +57,15 @@
     - TiDB Auto Scaling
     - TiKV Auto Scaling
     - TiFlash Auto Scaling
+* Web APP
+** Private cluster
+   + Deploy AKS cluster in the subscription
+   + Deploy Container APP(API) in the subscription to control AKS resource
+   + Web Application
+** Pubic cluster with IP restrict
+   + Deploy AKS Cluster in the subscription
+   + Add Backend IP whitelist to K8S
+   + Web Application
+** Public cluster without restrict
+   + Deploy AKS Cluster in the subscription
+   + Web Application
