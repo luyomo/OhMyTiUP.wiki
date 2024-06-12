@@ -33,11 +33,18 @@
     - How to use workflow to create AKS Cluster
     - Add progress of cluster creation
     - When does the private endpoint have multiple endpoints? And How to show in the private endpoint page.
+    - Embend the web shell terminal(https://github.com/yudai/gotty)
+    - Resolve the issue of the grafana page
+      #+BEGIN_SRC
+       app-index.js:35 Warning: findDOMNode is deprecated in StrictMode. findDOMNode was passed an instance of DomWrapper which is inside StrictMode. Instead, add a ref directly to the element you want to reference. Learn more about using refs safely here: https://reactjs.org/link/strict-mode-find-node
+    at div
+    at Spin (webpack-internal:///(app-pages-browser)/./node_modules/antd/es/spin/index.js:74:24)
+    at eval (webpack-internal:///(app-pages-browser)/./node_modules/@rc-component/trigger/es/TriggerWrapper.js:8:24)
+    at DomWrapper (webpack-internal:///(app-pages-browser)/./node_modules/rc-resize-observer/es/SingleObserver/DomWrapper.js:23:90)
+      #+END_SRC
   + Backend
     - Use tidb-operator 1.6 version
   + Azure
-    - Deploy grafana and open it from public load balancer
-    - Add firewall to the public loadbalancer
     - Deploy VM cluster to keep metrics
     - Add monitoring to VM load blancer
     - Collect Cluster log and sync it to supporter
