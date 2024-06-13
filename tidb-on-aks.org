@@ -8,12 +8,25 @@
   + Frontend
     - Config file update
       Where to get the config information of one version.
-      + TiDB
-      + TiKV
-      + PD
-      + TiFlash
-      + DM
-      + TiCDC
+      - Todo
+        - TiDB
+          + Read config structure from config/config.go to get whole structure of specific version.
+            Prepare golang script to extract config from config.go.
+          + Read Default value from config/config.go (https://github.com/pingcap/tidb/blob/v7.5.1/pkg/config/config.go#L888)
+            Prepare Default value from config/config.go(Almost same to the first one)
+          + Read config value from configmap applied to TiDB Cluster
+            Prepare golang script to read the configmap which need AKS kubeconfig
+          + Run query to fetch data [select * from information_schema.cluster_config]
+            | Config Name | Instance 01 | Instance 02 | Default | Ref |
+            |-------------+-------------+-------------+---------+-----|
+            |             |             |             |         |     |
+      - Component
+        + TiDB
+        + TiKV
+        + PD
+        + TiFlash
+        + DM
+        + TiCDC
     - Automatic fill in the client id/secret in the login page
     - TiDB Version config into DB
     - Region option config into DB
@@ -28,7 +41,7 @@
     - How to use workflow to create AKS Cluster
     - Add progress of cluster creation
     - When does the private endpoint have multiple endpoints? And How to show in the private endpoint page.
-    - Embend the web shell terminal(https://github.com/yudai/gotty)
+    - Embend the web shell terminal(https://github.com/yudai/gotty) or (https://www.supertechcrew.com/wetty-browser-ssh-terminal/)
     - Resolve the issue of the grafana page
       #+BEGIN_SRC
        app-index.js:35 Warning: findDOMNode is deprecated in StrictMode. findDOMNode was passed an instance of DomWrapper which is inside StrictMode. Instead, add a ref directly to the element you want to reference. Learn more about using refs safely here: https://reactjs.org/link/strict-mode-find-node
