@@ -1,0 +1,18 @@
+* Install
+** TODO TiDB Deployment on AKS
+** TODO DashBoard
+** TODO Grafana
+* TODO Backup & Restore
+* Upgrade
+** TODO AKS Update by TiCDC
+** TODO AKS Upgrade by PiTR
+** TODO AKS rolling upgrade
+** TODO AKS upgrade
+* Others
+** TODO Scale out/in
+** TODO Scale up/Down
+** TODO TiKV Disk Online extension
+** TODO Enterprise audit log
+** TODO HTAP
+* Troubleshooting
+** TODO Diag gather

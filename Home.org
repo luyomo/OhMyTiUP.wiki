@@ -1,3 +1,4 @@
 Welcome to the OhMyTiUP wiki!
 * Category
+** [[./tidb-on-aks-terraform][tidb-on-aks(terraform)]]
 ** [[./tidb-on-aks][TiDB-On-AKS]]
