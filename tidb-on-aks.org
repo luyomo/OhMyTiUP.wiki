@@ -82,3 +82,15 @@
 ** Public cluster without restrict
    + Deploy AKS Cluster in the subscription
    + Web Application
+* MIND
+** workflow preparation
+   + Create TiDB cluster task
+     - Create AKS Cluster
+     - Create AKS Node pool for each component
+     - Deploy CRD for TiDB Cluster
+     - Deploy TiDB operator
+     - Deploy TiDB Cluster using operator
+** Deploy controller into customer account
+   + Resources
+     - API controller(golang)
+       + cluster creation
